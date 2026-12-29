@@ -1,0 +1,12 @@
+{
+  "name": "lofi-room",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 scripts/serve.py",
+    "test": "node test/fit.mjs && node test/qc.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0"
+  }
+}

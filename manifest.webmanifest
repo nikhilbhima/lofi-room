@@ -1,0 +1,18 @@
+{
+  "name": "lofi room",
+  "short_name": "lofi room",
+  "description": "A pixel room to leave open while you work: lofi tapes, rain on the window, a focus timer and a cat that purrs.",
+  "id": "/lofi",
+  "start_url": "/lofi",
+  "scope": "/lofi",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#08101A",
+  "theme_color": "#08101A",
+  "icons": [
+    { "src": "/lofi/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/lofi/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/lofi/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
